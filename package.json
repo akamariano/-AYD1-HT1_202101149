@@ -1,6 +1,6 @@
 {
   "name": "ayd1-ht1-202101149",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "API REST para la Hoja de Trabajo 1 de AYD1",
   "main": "src/index.js",
   "scripts": {
